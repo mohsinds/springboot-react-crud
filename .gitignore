@@ -1,0 +1,23 @@
+# Build / IDE
+target/
+*.iml
+.idea/
+.vscode/
+*.class
+*.log
+*.jar
+*.war
+
+# Node
+node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Env / local
+.env
+.env.local
+*.local
+
+# OS
+.DS_Store
+Thumbs.db
